@@ -2691,6 +2691,394 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Interface_Expansion:PCF8574T"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.112 14.732 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PCF8574T"
+				(at 3.302 14.732 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, SOIC-16"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NXP Port-Expander"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOIC*7.5x10.3mm?P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PCF8574T_0_1"
+				(rectangle
+					(start -7.62 12.7)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PCF8574T_1_1"
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 10.16 180)
+					(length 2.54)
+					(name "P0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "~{INT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Level_Shifter:BOB-12009"
 			(pin_names
 				(offset 1.016)
@@ -5723,6 +6111,76 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Vert Pos."
+		(exclude_from_sim no)
+		(at 31.75 124.206 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0c4a72f5-7224-40e8-bd17-839eb252ac5a")
+	)
+	(text "Trig Level"
+		(exclude_from_sim no)
+		(at 87.884 150.114 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "13c609cb-9fee-47c5-a13e-280c28b50a92")
+	)
+	(text "Horiz Pos."
+		(exclude_from_sim no)
+		(at 101.346 124.714 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "278509d9-1411-49a3-9bce-81e5ba9bc0a5")
+	)
+	(text "Vert Pos."
+		(exclude_from_sim no)
+		(at 65.786 124.714 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2e80a09e-8725-4413-a3b0-6fdb1a4e3378")
+	)
+	(text "Ch1 Volts/Div."
+		(exclude_from_sim no)
+		(at 32.004 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "437f7657-6462-403d-9254-f355604ec9ca")
+	)
+	(text "Time/Div."
+		(exclude_from_sim no)
+		(at 101.854 101.092 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7f352d62-1b52-4882-87a0-c227f6b84692")
+	)
+	(text "Ch2 Volts/Div."
+		(exclude_from_sim no)
+		(at 66.04 101.346 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b7584947-57a0-4791-a5ea-e164993a4c49")
+	)
 	(junction
 		(at 257.81 128.27)
 		(diameter 0)
@@ -5742,12 +6200,6 @@
 		(uuid "4b156f08-7821-4404-807d-5fb1ae1821f4")
 	)
 	(junction
-		(at 146.05 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ee3b629-0c42-4236-baf5-6f8abd5eeb72")
-	)
-	(junction
 		(at 257.81 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5760,18 +6212,6 @@
 		(uuid "86ff5160-6941-4f65-aaa8-d425f6a65d9d")
 	)
 	(junction
-		(at 146.05 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89f1262e-9464-419a-8a6e-544a0fef1cd6")
-	)
-	(junction
-		(at 146.05 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92191ce5-b5c0-4463-bba1-e7af8212bf6d")
-	)
-	(junction
 		(at 203.2 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5782,12 +6222,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad5181f5-bef1-4544-b9a0-56991e495fb0")
-	)
-	(junction
-		(at 146.05 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4167d4a-e7da-4cf2-bce5-5a10617e07cb")
 	)
 	(junction
 		(at 226.06 125.73)
@@ -5925,16 +6359,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 177.8) (xy 147.32 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "104b66ab-71c7-4bdc-bae0-e700419a5e82")
-	)
-	(wire
-		(pts
 			(xy 162.56 63.5) (xy 166.37 63.5)
 		)
 		(stroke
@@ -5945,23 +6369,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 74.93) (xy 91.44 74.93)
+			(xy 50.8 177.8) (xy 67.31 177.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1834bde1-2237-4dd8-a635-9355456351a4")
-	)
-	(wire
-		(pts
-			(xy 157.48 187.96) (xy 160.02 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "188916d2-3cfa-466b-89c0-8a0868d125c0")
+		(uuid "20692e11-e8df-4994-be8c-2154e3704443")
 	)
 	(wire
 		(pts
@@ -6005,6 +6419,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 111.76) (xy 93.98 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2689b024-93c1-4050-a45c-94b05bc3de1b")
+	)
+	(wire
+		(pts
+			(xy 55.88 139.7) (xy 58.42 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27b0a6a5-9c90-45bd-9843-bdc1a9649dc6")
+	)
+	(wire
+		(pts
 			(xy 143.51 66.04) (xy 148.59 66.04)
 		)
 		(stroke
@@ -6022,16 +6456,6 @@
 			(type default)
 		)
 		(uuid "2da615d9-43a0-47e6-8385-60dfd1e192f6")
-	)
-	(wire
-		(pts
-			(xy 157.48 177.8) (xy 158.75 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e2df7a9-7714-4745-84ce-8ed3f9b9da21")
 	)
 	(wire
 		(pts
@@ -6072,6 +6496,26 @@
 			(type default)
 		)
 		(uuid "300fdb8b-b9f1-493f-94eb-d9efa3ce0189")
+	)
+	(wire
+		(pts
+			(xy 21.59 139.7) (xy 24.13 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "306ce8d3-dfac-40ec-ad35-82bf0d5bc627")
+	)
+	(wire
+		(pts
+			(xy 55.88 111.76) (xy 58.42 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31313e1e-e93a-4bbe-bbe1-12433bf17fa2")
 	)
 	(wire
 		(pts
@@ -6135,6 +6579,26 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 139.7) (xy 73.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3caee79d-8a42-43b5-ac18-c65a6b581688")
+	)
+	(wire
+		(pts
+			(xy 54.61 167.64) (xy 50.8 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7783fb-9792-44f9-8446-10de93eb45ea")
+	)
+	(wire
+		(pts
 			(xy 252.73 72.39) (xy 255.27 72.39)
 		)
 		(stroke
@@ -6145,16 +6609,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 167.64) (xy 146.05 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "413ec635-0707-46e8-87e1-6bc6c41922a7")
-	)
-	(wire
-		(pts
 			(xy 248.92 102.87) (xy 255.27 102.87)
 		)
 		(stroke
@@ -6162,6 +6616,26 @@
 			(type default)
 		)
 		(uuid "41728256-ae4c-4ae9-8131-93368ea9f45f")
+	)
+	(wire
+		(pts
+			(xy 21.59 116.84) (xy 24.13 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42033722-38ff-44af-a9f5-dea2b968eb58")
+	)
+	(wire
+		(pts
+			(xy 40.64 139.7) (xy 39.37 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43af74c4-fbb0-4bae-80b8-901ab0479f1d")
 	)
 	(wire
 		(pts
@@ -6195,6 +6669,36 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 180.34) (xy 50.8 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "473e4e83-8a14-49c2-bb52-2a0fcf1bba5a")
+	)
+	(wire
+		(pts
+			(xy 110.49 134.62) (xy 109.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479114c5-5cc3-4410-8d8b-f2d13a0e5af7")
+	)
+	(wire
+		(pts
+			(xy 25.4 162.56) (xy 30.48 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "484ff2e0-3997-4842-b9ef-7f001bcc3401")
+	)
+	(wire
+		(pts
 			(xy 265.43 102.87) (xy 269.24 102.87)
 		)
 		(stroke
@@ -6225,6 +6729,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 116.84) (xy 58.42 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f3ef68e-e097-404d-9118-ca4ff6324954")
+	)
+	(wire
+		(pts
 			(xy 241.3 149.86) (xy 257.81 149.86)
 		)
 		(stroke
@@ -6252,6 +6766,16 @@
 			(type default)
 		)
 		(uuid "63bfaaf8-d72a-450d-afc4-99465efeba36")
+	)
+	(wire
+		(pts
+			(xy 54.61 165.1) (xy 50.8 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64acaf1e-1dd1-4c01-9105-dd69f9fed631")
 	)
 	(wire
 		(pts
@@ -6295,6 +6819,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 139.7) (xy 93.98 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a16898c-3d58-414d-9a2d-b73ac9cf5661")
+	)
+	(wire
+		(pts
 			(xy 226.06 119.38) (xy 241.3 119.38)
 		)
 		(stroke
@@ -6312,6 +6846,16 @@
 			(type default)
 		)
 		(uuid "70943825-91b2-4e60-8e08-cec265746e87")
+	)
+	(wire
+		(pts
+			(xy 96.52 160.02) (xy 95.25 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7187128d-f971-4c22-8af8-34b8395f545d")
 	)
 	(wire
 		(pts
@@ -6345,16 +6889,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 139.7) (xy 146.05 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "763fd67f-40c2-4226-8a21-a624718ff9b3")
-	)
-	(wire
-		(pts
 			(xy 247.65 107.95) (xy 255.27 107.95)
 		)
 		(stroke
@@ -6382,6 +6916,16 @@
 			(type default)
 		)
 		(uuid "789d5d85-f026-49f9-bb7e-9740a3dc60fc")
+	)
+	(wire
+		(pts
+			(xy 50.8 172.72) (xy 63.5 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d3cf5a5-2c97-4b59-b9a7-692f1a998050")
 	)
 	(wire
 		(pts
@@ -6415,16 +6959,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 167.64) (xy 158.75 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86717dd3-d779-4487-9e47-b18655cac870")
-	)
-	(wire
-		(pts
 			(xy 257.81 125.73) (xy 257.81 128.27)
 		)
 		(stroke
@@ -6455,13 +6989,13 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 187.96) (xy 146.05 195.58)
+			(xy 90.17 72.39) (xy 88.9 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ba59619-e616-4c12-a48c-cf6a56a9477e")
+		(uuid "8a9d288c-a554-4066-9b1f-04f004a9a4b7")
 	)
 	(wire
 		(pts
@@ -6485,6 +7019,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 116.84) (xy 93.98 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9287e5d8-f0d7-4d11-ba8b-a4e3cb2c2cbf")
+	)
+	(wire
+		(pts
+			(xy 50.8 175.26) (xy 78.74 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9600b1a4-f0aa-4d1a-808f-024124824679")
+	)
+	(wire
+		(pts
 			(xy 143.51 63.5) (xy 148.59 63.5)
 		)
 		(stroke
@@ -6505,23 +7059,33 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 156.21) (xy 146.05 167.64)
+			(xy 110.49 139.7) (xy 109.22 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c05c172-8e53-4bc2-976d-d156bf77cad4")
+		(uuid "9d29871d-6417-4864-8b0e-fd99fe6fa3c3")
 	)
 	(wire
 		(pts
-			(xy 146.05 187.96) (xy 146.05 177.8)
+			(xy 40.64 134.62) (xy 39.37 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9f66e8c7-4461-4d5f-b8bf-6b64219b9326")
+		(uuid "9e4d0ba0-80e3-4b8d-ac81-b9b8a88078b3")
+	)
+	(wire
+		(pts
+			(xy 91.44 134.62) (xy 93.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6e67aab-c6d8-4004-be39-d53afb7ac0a2")
 	)
 	(wire
 		(pts
@@ -6545,6 +7109,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 165.1) (xy 95.25 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b00ecba7-fb91-48c5-9179-f993fe1c4cf0")
+	)
+	(wire
+		(pts
 			(xy 143.51 71.12) (xy 148.59 71.12)
 		)
 		(stroke
@@ -6552,26 +7126,6 @@
 			(type default)
 		)
 		(uuid "b27790fd-4505-4e10-b6ae-bfdcbdb99ae6")
-	)
-	(wire
-		(pts
-			(xy 146.05 156.21) (xy 147.32 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2d21c50-0126-4a43-a52c-1c54bbede812")
-	)
-	(wire
-		(pts
-			(xy 146.05 187.96) (xy 147.32 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4a4c956-d4b1-4cda-bd08-544b69458c43")
 	)
 	(wire
 		(pts
@@ -6615,13 +7169,13 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 177.8) (xy 167.64 177.8)
+			(xy 21.59 134.62) (xy 24.13 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bf1718c2-8681-439f-bc62-208014ccbc8a")
+		(uuid "c2ad3685-361a-431f-9f68-f5df3089ea3c")
 	)
 	(wire
 		(pts
@@ -6675,6 +7229,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 162.56) (xy 50.8 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc05bef4-5e2f-4c55-92c0-eb50f8312dc0")
+	)
+	(wire
+		(pts
 			(xy 248.92 45.72) (xy 261.62 45.72)
 		)
 		(stroke
@@ -6682,6 +7246,16 @@
 			(type default)
 		)
 		(uuid "cd2b0dbc-7d13-4135-8fdc-60f05a62a595")
+	)
+	(wire
+		(pts
+			(xy 25.4 165.1) (xy 30.48 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d10ec808-9e6f-4610-a65a-4b6e239923c9")
 	)
 	(wire
 		(pts
@@ -6695,16 +7269,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 156.21) (xy 167.64 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8165333-8082-43ff-adf9-60c966650d19")
-	)
-	(wire
-		(pts
 			(xy 133.35 110.49) (xy 139.7 110.49)
 		)
 		(stroke
@@ -6712,6 +7276,26 @@
 			(type default)
 		)
 		(uuid "d8225941-e057-417a-be65-3dedb6a53b80")
+	)
+	(wire
+		(pts
+			(xy 55.88 134.62) (xy 58.42 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daf5a9ff-0570-437f-9da2-be109b922118")
+	)
+	(wire
+		(pts
+			(xy 74.93 134.62) (xy 73.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db4676c0-b499-4f80-8a4b-d1e880bb68b7")
 	)
 	(wire
 		(pts
@@ -6735,13 +7319,23 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 148.59) (xy 146.05 156.21)
+			(xy 90.17 69.85) (xy 88.9 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e1c10fbb-abcc-4e79-98c5-ed74c0ee8ddd")
+		(uuid "e043ca6d-26cb-4990-b912-dfd87175d93c")
+	)
+	(wire
+		(pts
+			(xy 54.61 170.18) (xy 50.8 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e45e0cdc-eec7-4d80-9c88-57edfca98caa")
 	)
 	(wire
 		(pts
@@ -6805,16 +7399,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 167.64) (xy 147.32 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9d91edf-368a-48e7-81d8-66cec152119e")
-	)
-	(wire
-		(pts
 			(xy 265.43 72.39) (xy 267.97 72.39)
 		)
 		(stroke
@@ -6845,16 +7429,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 167.64) (xy 167.64 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef41a01a-9e8c-401e-adde-85eddb021ab3")
-	)
-	(wire
-		(pts
 			(xy 212.09 48.26) (xy 215.9 48.26)
 		)
 		(stroke
@@ -6872,6 +7446,16 @@
 			(type default)
 		)
 		(uuid "f241484f-7956-45e3-b019-c98dc77fadce")
+	)
+	(wire
+		(pts
+			(xy 21.59 111.76) (xy 24.13 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3e1912c-1eca-4881-89bb-e90daf666abf")
 	)
 	(wire
 		(pts
@@ -6915,16 +7499,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 156.21) (xy 158.75 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdb5cf5e-ed98-4dd8-b7f3-43eff9fec767")
-	)
-	(wire
-		(pts
 			(xy 265.43 77.47) (xy 269.24 77.47)
 		)
 		(stroke
@@ -6942,6 +7516,46 @@
 			(type default)
 		)
 		(uuid "ffb6bdd7-4a72-4e66-9551-ab53ab68b90d")
+	)
+	(label "SW4_A"
+		(at 55.88 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09cec348-6274-4973-88ae-ab17310e6165")
+	)
+	(label "SW5_B"
+		(at 55.88 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b6b32f8-c4f2-4d01-bc2f-d98ddbd56230")
+	)
+	(label "SW1_B"
+		(at 118.11 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b7ff521-c6d0-48bf-a453-4689fab3a0cf")
+	)
+	(label "SW4_SW1"
+		(at 74.93 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10a2af84-5dc0-4579-8e13-ede15dbafd2c")
 	)
 	(label "CH1-ADC"
 		(at 214.63 71.12 0)
@@ -6973,6 +7587,16 @@
 		)
 		(uuid "173a2d9a-de7c-4496-bb48-9429c7de6ede")
 	)
+	(label "SW5_A"
+		(at 152.4 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "189a1acc-8ff2-4127-83a4-6ab5f6e7f8ae")
+	)
 	(label "PICO_SCLK"
 		(at 148.59 71.12 0)
 		(effects
@@ -6993,6 +7617,16 @@
 		)
 		(uuid "1f58f96f-d924-42ec-a421-0c22072dc11c")
 	)
+	(label "SW3_A"
+		(at 118.11 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "21b4a319-f758-4566-8e90-27497e2bf7c9")
+	)
 	(label "L1"
 		(at 162.56 50.8 180)
 		(effects
@@ -7002,16 +7636,6 @@
 			(justify right bottom)
 		)
 		(uuid "24f57d97-7d82-4c13-8ddc-a4718741693e")
-	)
-	(label "BTN_LAD"
-		(at 146.05 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "25be72bc-88b1-4939-974d-78f3a92545c7")
 	)
 	(label "L5"
 		(at 241.3 45.72 180)
@@ -7033,6 +7657,36 @@
 		)
 		(uuid "293c5f3f-38c5-4c15-b23a-83ad9bf151d7")
 	)
+	(label "SW1_B"
+		(at 21.59 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "29a1bb67-9ace-45b6-bd61-4a791427452e")
+	)
+	(label "SW4_A"
+		(at 118.11 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a832379-f3f5-4ac7-9858-3bc135d210cb")
+	)
+	(label "SW3_SW1"
+		(at 40.64 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c6fa44f-1a87-4504-be5e-c8c33d4a4c73")
+	)
 	(label "L5"
 		(at 162.56 60.96 180)
 		(effects
@@ -7043,6 +7697,16 @@
 		)
 		(uuid "2cbf3404-3a07-462e-b98b-ac4ca2074761")
 	)
+	(label "SW7_B"
+		(at 156.21 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2d09016e-d859-44aa-b2d4-dbc38a18998a")
+	)
 	(label "NANO_TX"
 		(at 180.34 118.11 0)
 		(effects
@@ -7052,6 +7716,16 @@
 			(justify left bottom)
 		)
 		(uuid "2e04a713-3424-4a61-892e-7c0ec06f0e17")
+	)
+	(label "SW8_SW1"
+		(at 96.52 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2eb6dba3-7e68-47ba-bf31-810ceb40f93b")
 	)
 	(label "PICO_MISO"
 		(at 215.9 53.34 0)
@@ -7113,6 +7787,26 @@
 		)
 		(uuid "4ba65868-0bcb-4cbd-80a5-fbd649317126")
 	)
+	(label "SW8_SW1"
+		(at 54.61 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c133e82-c088-4318-b8de-8454c94e1ee0")
+	)
+	(label "SW7_A"
+		(at 91.44 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c4f583b-d4cc-48b7-b27b-199f84886a4a")
+	)
 	(label "PI_RX"
 		(at 133.35 118.11 0)
 		(effects
@@ -7122,6 +7816,26 @@
 			(justify left bottom)
 		)
 		(uuid "4f8eca35-4417-42bf-8f3f-065bb991008f")
+	)
+	(label "SW6_A"
+		(at 187.96 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "50f75276-02db-40d2-9708-ace2f30f8071")
+	)
+	(label "SW3_B"
+		(at 118.11 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51874e5c-a411-4f56-89c1-c8fd09aa485d")
 	)
 	(label "NANO_RX"
 		(at 180.34 115.57 0)
@@ -7133,6 +7847,16 @@
 		)
 		(uuid "527d91a1-1c39-4a91-a08c-744ff5931f51")
 	)
+	(label "PCF_SCL"
+		(at 90.17 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5404cd3f-bf03-47c5-8488-0f47713d4d02")
+	)
 	(label "PI_3V3"
 		(at 133.35 110.49 0)
 		(effects
@@ -7142,6 +7866,16 @@
 			(justify left bottom)
 		)
 		(uuid "5481a611-2872-48fd-8093-722821cb1aac")
+	)
+	(label "SW3_A"
+		(at 21.59 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "56b0f3f4-9f86-4c16-ac9a-5b4652db0498")
 	)
 	(label "L4"
 		(at 251.46 43.18 180)
@@ -7153,6 +7887,26 @@
 		)
 		(uuid "58eb2607-d59f-4358-8c6a-5508fdcf4d88")
 	)
+	(label "SW5_B"
+		(at 152.4 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5acd7beb-16ad-4e9c-91e3-d5e5be5bda60")
+	)
+	(label "SW7_SW1"
+		(at 110.49 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c1861d2-84c8-4c9b-a4e6-c2db351830d5")
+	)
 	(label "L6"
 		(at 162.56 63.5 180)
 		(effects
@@ -7162,6 +7916,16 @@
 			(justify right bottom)
 		)
 		(uuid "608d269c-6243-4f6b-8d0f-6085f76a46d1")
+	)
+	(label "SW4_SW1"
+		(at 54.61 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66d214a2-7776-4303-a57e-be91de42dc2a")
 	)
 	(label "CH2-ADC"
 		(at 215.9 147.32 0)
@@ -7193,6 +7957,16 @@
 		)
 		(uuid "6def5868-72ce-40f2-92ce-67da8c3025b3")
 	)
+	(label "PCF_SCL"
+		(at 25.4 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ed7e5c9-f1da-484d-a139-a41d422abc28")
+	)
 	(label "CH2_1x"
 		(at 247.65 107.95 0)
 		(effects
@@ -7203,6 +7977,16 @@
 		)
 		(uuid "6f05d711-9e3a-417a-89b9-ea7441435697")
 	)
+	(label "SW1_A"
+		(at 118.11 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8180913b-6362-4ce1-b61c-e1c390223911")
+	)
 	(label "L2"
 		(at 251.46 38.1 180)
 		(effects
@@ -7212,6 +7996,26 @@
 			(justify right bottom)
 		)
 		(uuid "824c7c28-0c8f-487e-b7b5-a15bc24724d5")
+	)
+	(label "SW3_B"
+		(at 21.59 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "82650151-9020-4a18-a794-d0539d79fc2c")
+	)
+	(label "SW6_B"
+		(at 187.96 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84a72380-37bf-44bd-afb8-5991d0464e91")
 	)
 	(label "CH1_10x"
 		(at 274.32 124.46 0)
@@ -7273,6 +8077,56 @@
 		)
 		(uuid "8de3f4c7-4a1d-4ca2-86b3-9aff24fa9d0a")
 	)
+	(label "SW4_B"
+		(at 55.88 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ed95109-fc08-4ab1-8d94-90965739cd27")
+	)
+	(label "PCF_SDA"
+		(at 25.4 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "933a5994-5bb4-419f-9363-c4d73d69251f")
+	)
+	(label "SW7_A"
+		(at 156.21 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94371ed1-ab32-4997-913c-04bebd131bec")
+	)
+	(label "SW6_B"
+		(at 91.44 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "999f3a16-ace3-4189-b416-027d8f60aca7")
+	)
+	(label "SW1_A"
+		(at 21.59 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e56f77d-da37-4403-becf-2307bfc8829e")
+	)
 	(label "PICO_MOSI"
 		(at 215.9 45.72 0)
 		(effects
@@ -7303,6 +8157,16 @@
 		)
 		(uuid "aa0b0fc0-d62e-4545-81f6-9657e76485d7")
 	)
+	(label "SW6_A"
+		(at 91.44 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac590bcd-0674-406d-b0dc-aa7533a3f683")
+	)
 	(label "PICO_MISO"
 		(at 148.59 66.04 0)
 		(effects
@@ -7313,15 +8177,15 @@
 		)
 		(uuid "b368d0aa-ff97-453c-b8f8-e562281cb6d5")
 	)
-	(label "BTN_LAD"
-		(at 91.44 74.93 0)
+	(label "SW3_SW1"
+		(at 54.61 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b7fc6064-f6c4-4829-8f52-694c8bc71079")
+		(uuid "b4b0dddd-3c2d-43f1-9ed9-dae7d91415b8")
 	)
 	(label "CH1_1x"
 		(at 274.32 132.08 0)
@@ -7363,6 +8227,16 @@
 		)
 		(uuid "c2428f2e-c005-46cf-8812-4ae4c3de8d9a")
 	)
+	(label "SW7_SW1"
+		(at 54.61 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8bdd33c-21a2-4aa8-a4b8-4c6cf4662fe4")
+	)
 	(label "PICO_MOSI"
 		(at 148.59 68.58 0)
 		(effects
@@ -7372,6 +8246,16 @@
 			(justify left bottom)
 		)
 		(uuid "c9dae1d1-8010-40f7-bff4-23745812ad31")
+	)
+	(label "SW5_A"
+		(at 55.88 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d00ff324-7eb0-4ba9-b0f6-2503c883f56c")
 	)
 	(label "PICO_CS"
 		(at 148.59 63.5 0)
@@ -7413,6 +8297,16 @@
 		)
 		(uuid "df421320-5ed4-4be5-b5eb-2f404697a373")
 	)
+	(label "SW7_B"
+		(at 91.44 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5cc947b-2484-46f5-8371-fa5d189ec11f")
+	)
 	(label "CH2_1x"
 		(at 274.32 153.67 0)
 		(effects
@@ -7423,6 +8317,16 @@
 		)
 		(uuid "f0a4f5eb-3591-4882-82a2-ac484b50e9ad")
 	)
+	(label "PCF_SDA"
+		(at 90.17 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f675a256-bd36-4f5a-9c4f-ad3b6f5af2fc")
+	)
 	(label "CH1_10x"
 		(at 243.84 64.77 0)
 		(effects
@@ -7432,6 +8336,16 @@
 			(justify left bottom)
 		)
 		(uuid "f6807b5c-c979-49b8-98ad-84d0a61a57d1")
+	)
+	(label "SW4_B"
+		(at 118.11 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f98d5c9d-c42b-4f5f-82da-b9ad848b7170")
 	)
 	(label "CH2_10x"
 		(at 274.32 146.05 0)
@@ -7621,8 +8535,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 152.4 187.96 0)
+		(lib_id "power:GND")
+		(at 55.88 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7631,9 +8545,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "098b4c8b-f3c7-4f8e-9df2-6ea1b3ed8e93")
-		(property "Reference" "SW10"
-			(at 152.4 180.34 0)
+		(uuid "09ce76ec-1d2f-4c17-8871-f99e6e81be9d")
+		(property "Reference" "#PWR029"
+			(at 55.88 196.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7642,8 +8557,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 152.4 182.88 0)
+		(property "Value" "GND"
+			(at 55.88 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7653,7 +8568,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 182.88 0)
+			(at 55.88 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +8579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 182.88 0)
+			(at 55.88 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7674,8 +8589,8 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 152.4 187.96 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7686,23 +8601,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef12caab-d044-4ac6-b26c-8b438b495257")
-		)
-		(pin "2"
-			(uuid "f8c7aea6-f649-41f7-b81f-ed8026c18521")
+			(uuid "b0bc1fba-f6bf-4762-8227-04b650b84312")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "SW10")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 162.56 156.21 90)
+		(lib_id "power:GND")
+		(at 24.13 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7711,9 +8623,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "09ce4400-70b9-4a33-b88e-b79a336648ac")
-		(property "Reference" "R17"
-			(at 162.56 149.86 90)
+		(uuid "0b5bdbf2-a9a8-414b-8c46-c96d285119c6")
+		(property "Reference" "#PWR040"
+			(at 17.78 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7722,18 +8635,19 @@
 				)
 			)
 		)
-		(property "Value" "10K"
-			(at 162.56 152.4 90)
+		(property "Value" "GND"
+			(at 20.32 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 157.988 90)
+			(at 24.13 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,7 +8658,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 156.21 0)
+			(at 24.13 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,8 +8668,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 162.56 156.21 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7766,15 +8680,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8716f6b7-e1c7-4bf9-873e-d7ccedd96624")
-		)
-		(pin "2"
-			(uuid "663f8c07-e0a3-426d-a251-43d23ec919f3")
+			(uuid "bf698d4e-28a3-4ea1-8fcf-431d65f4bcce")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "R17")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -7855,85 +8766,6 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 167.64 156.21 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ca43843-ebb7-4dde-a64b-c5be05e32817")
-		(property "Reference" "#PWR030"
-			(at 173.99 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 171.45 156.2099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d3d02f3-0fc6-4535-a3ec-b73fc8a0b2d2")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -8097,7 +8929,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 167.64 177.8 90)
+		(at 30.48 180.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8106,9 +8938,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "16d0f140-17eb-49a7-9c03-d42ebd002f9f")
-		(property "Reference" "#PWR028"
-			(at 173.99 177.8 0)
+		(uuid "13daefcb-7d86-410d-abaf-8daa63daac10")
+		(property "Reference" "#PWR036"
+			(at 24.13 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8119,7 +8951,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 177.7999 90)
+			(at 26.67 180.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8130,7 +8962,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 177.8 0)
+			(at 30.48 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 177.8 0)
+			(at 30.48 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,7 +8984,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 177.8 0)
+			(at 30.48 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8163,12 +8995,94 @@
 			)
 		)
 		(pin "1"
-			(uuid "8e2da3bb-2c36-4d91-aa4b-e1362da2cff2")
+			(uuid "87223271-4913-403d-88d8-22d309e7ee7e")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "#PWR028")
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 55.88 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dd166bc-6a6a-475a-ba41-35fa924c04ac")
+		(property "Reference" "SW10"
+			(at 57.15 184.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 57.15 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 55.88 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6251293-07d2-4c83-aa05-63545bb285f2")
+		)
+		(pin "2"
+			(uuid "a582884f-3f3d-431e-992d-e1fa9115a915")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "SW10")
 					(unit 1)
 				)
 			)
@@ -8255,8 +9169,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 146.05 144.78 180)
+		(lib_id "power:GND")
+		(at 58.42 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8265,20 +9179,20 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "21ff1e9e-6e38-4a3f-b418-ee8b0684748f")
-		(property "Reference" "R18"
-			(at 148.59 143.5099 0)
+		(uuid "21d98509-199d-4652-9cfc-42d06f2468e3")
+		(property "Reference" "#PWR042"
+			(at 52.07 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "10K"
-			(at 148.59 146.0499 0)
+		(property "Value" "GND"
+			(at 54.61 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8289,7 +9203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.828 144.78 90)
+			(at 58.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8300,7 +9214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 144.78 0)
+			(at 58.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8310,8 +9224,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 146.05 144.78 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 58.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8322,15 +9236,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "79058c91-7510-4747-ae08-3dfbca5136f1")
-		)
-		(pin "2"
-			(uuid "7f5d2cd3-7a12-43c5-9f66-da6b2d7083c3")
+			(uuid "0983b0a1-0f5d-44fb-ace7-23737c1391c6")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "R18")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -9267,6 +10178,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 96.52 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4823a6a3-9935-4d84-b892-8fd8bab46c6b")
+		(property "Reference" "#PWR033"
+			(at 96.52 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "315b8633-7806-4094-8052-1779dc8930d4")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 267.97 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -9452,7 +10441,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 96.52 116.84 0)
+		(at 162.56 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9463,7 +10452,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a8a34b1-e689-41d6-900f-6365161987a5")
 		(property "Reference" "SW14"
-			(at 96.52 110.49 0)
+			(at 162.56 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9473,7 +10462,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 96.52 113.03 0)
+			(at 162.56 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9483,7 +10472,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 116.84 0)
+			(at 162.56 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9494,7 +10483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 116.84 0)
+			(at 162.56 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9505,7 +10494,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 96.52 116.84 0)
+			(at 162.56 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9531,86 +10520,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 146.05 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4e4bf94a-5584-4b3e-9830-603ed6071667")
-		(property "Reference" "#PWR027"
-			(at 146.05 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 146.05 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 146.05 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c105c92a-09ba-4493-b394-983afc37822d")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 90.17 138.43 0)
+		(at 101.6 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9621,7 +10532,7 @@
 		(fields_autoplaced yes)
 		(uuid "509598ce-9fd4-4efe-af37-e1f4af1db435")
 		(property "Reference" "SW6"
-			(at 90.17 128.27 0)
+			(at 101.6 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9631,7 +10542,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 90.17 130.81 0)
+			(at 101.6 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9641,7 +10552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 134.366 0)
+			(at 97.79 110.236 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,7 +10563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 131.826 0)
+			(at 101.6 107.696 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +10574,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 90.17 138.43 0)
+			(at 101.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9692,6 +10603,84 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.64 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5223b2b5-1ed4-462d-94a1-8b059794bea7")
+		(property "Reference" "#PWR034"
+			(at 40.64 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f0d870e-a70a-4e27-9cf3-62416d44c221")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -9778,85 +10767,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 160.02 187.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52dab901-3212-4bcd-b324-72b48e648029")
-		(property "Reference" "#PWR01"
-			(at 166.37 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 187.9599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ebc959af-7240-4082-9eee-9121a3adb31b")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 245.11 50.8 90)
 		(unit 1)
@@ -9936,8 +10846,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 152.4 167.64 0)
+		(lib_id "power:GND")
+		(at 30.48 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9946,9 +10856,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "590fde68-de08-47b5-8f38-2f1b09c98435")
-		(property "Reference" "SW12"
-			(at 152.4 160.02 0)
+		(uuid "59257155-c346-4226-922f-4f839bfd3abe")
+		(property "Reference" "#PWR037"
+			(at 24.13 177.8 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9957,18 +10868,19 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 152.4 162.56 0)
+		(property "Value" "GND"
+			(at 26.67 177.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 162.56 0)
+			(at 30.48 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9979,7 +10891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 162.56 0)
+			(at 30.48 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9989,88 +10901,8 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 152.4 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c26a3fc4-9c91-47fa-b63d-be40557401d4")
-		)
-		(pin "2"
-			(uuid "c2b33101-4788-4b5e-a940-f6dbf58a396e")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "SW12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 152.4 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a571f74-a20b-487e-8d60-82f6869dd22d")
-		(property "Reference" "SW11"
-			(at 152.4 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 152.4 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 152.4 177.8 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10081,15 +10913,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e8408969-27e7-4e43-9357-93915e11a762")
-		)
-		(pin "2"
-			(uuid "af65fb8c-3132-4658-bc53-44c343189eab")
+			(uuid "289c0208-c1cf-4a21-8298-26b9dc0dc8c9")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "SW11")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -10422,6 +11251,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 67.31 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b32dbe6-f35a-42b4-8a0a-c331d5e7fe0d")
+		(property "Reference" "SW11"
+			(at 68.58 181.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 68.58 184.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 67.31 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87b09aea-158d-4497-b6fd-623dff0f9798")
+		)
+		(pin "2"
+			(uuid "ac51b736-5150-40b5-bfd6-494edba8e232")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "SW11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:MCP6002-xP")
 		(at 233.68 147.32 180)
 		(unit 2)
@@ -10520,8 +11431,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 152.4 156.21 0)
+		(lib_id "power:GND")
+		(at 78.74 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10530,9 +11441,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "72e27ca0-11c0-4b82-a667-aa4066f64abf")
-		(property "Reference" "SW13"
-			(at 152.4 148.59 0)
+		(uuid "70022744-0e01-4762-9e07-6c3f33972e45")
+		(property "Reference" "#PWR027"
+			(at 78.74 191.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10541,8 +11453,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 152.4 151.13 0)
+		(property "Value" "GND"
+			(at 78.74 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10552,7 +11464,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 151.13 0)
+			(at 78.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10563,7 +11475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 151.13 0)
+			(at 78.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10573,8 +11485,8 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 152.4 156.21 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 78.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,15 +11497,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "237f6994-aee2-4b5e-9fe4-74d06e09c3bf")
-		)
-		(pin "2"
-			(uuid "22e76854-4807-4d1b-945c-9f11bd9d4244")
+			(uuid "ab0da058-f652-428d-ba4d-62f86e08634c")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "SW13")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10601,7 +11510,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 60.96 156.21 0)
+		(at 66.04 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10612,7 +11521,7 @@
 		(fields_autoplaced yes)
 		(uuid "734eb3d3-f14b-4c3f-be6e-ba71c4decfe8")
 		(property "Reference" "SW4"
-			(at 60.96 146.05 0)
+			(at 66.04 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10622,7 +11531,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 60.96 148.59 0)
+			(at 66.04 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10632,7 +11541,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 152.146 0)
+			(at 62.23 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10643,7 +11552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 149.606 0)
+			(at 66.04 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10654,7 +11563,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 60.96 156.21 0)
+			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10683,6 +11592,84 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 67.31 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "739c62c1-50eb-4aca-8660-5c86b9d58a39")
+		(property "Reference" "#PWR028"
+			(at 67.31 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6adce5e-629b-4ab0-8370-ec0d5dda20ad")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -11015,6 +12002,240 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 40.64 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "818afb36-3763-4331-9878-5284d689f259")
+		(property "Reference" "#PWR030"
+			(at 40.64 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61f8e1a7-658e-47f7-b93a-ef721b202a2c")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 110.49 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85386703-3878-4ced-a0ef-a5e0408560b4")
+		(property "Reference" "#PWR032"
+			(at 110.49 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e14079f-785a-4a8e-846f-33e4e19303ee")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "856ff3b1-876f-45ae-bf4a-ce51ba27d4de")
+		(property "Reference" "#PWR035"
+			(at 40.64 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 40.64 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a93a0304-6e7b-4e94-9536-a6a1862b349b")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 254 147.32 0)
 		(unit 1)
@@ -11230,7 +12451,7 @@
 		(dnp no)
 		(uuid "8e5e34d1-8756-4a53-abf1-3557ab8eab30")
 		(property "Reference" "TP1"
-			(at 47.498 67.31 90)
+			(at 47.498 66.802 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11240,7 +12461,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 54.102 67.31 90)
+			(at 54.356 66.802 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11295,8 +12516,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 162.56 177.8 90)
+		(lib_id "Switch:SW_Push")
+		(at 68.58 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11305,9 +12526,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9380ea4b-cf49-4ae2-acab-42c394e0d6bd")
-		(property "Reference" "R15"
-			(at 162.56 171.45 90)
+		(uuid "8f21860f-494a-4de9-9405-d1e0790deb93")
+		(property "Reference" "SW13"
+			(at 68.58 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11316,8 +12537,8 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
-			(at 162.56 173.99 90)
+		(property "Value" "SW_Push"
+			(at 68.58 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11327,7 +12548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 179.578 90)
+			(at 68.58 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11338,7 +12559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 177.8 0)
+			(at 68.58 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11348,8 +12569,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 162.56 177.8 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 68.58 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11360,15 +12581,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "396da89e-f4ca-4cb5-9247-d4cda10bb648")
+			(uuid "8292b94f-4fe9-4a82-a268-f0e211d3d169")
 		)
 		(pin "2"
-			(uuid "b0f3dbe6-7f22-41e7-89e5-29809cbd494a")
+			(uuid "ec13aba3-8f5c-4d55-8d82-50cf02edb973")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "R15")
+					(reference "SW13")
 					(unit 1)
 				)
 			)
@@ -11640,85 +12861,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 167.64 167.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9c79a926-a515-4408-aab2-65da1d2b25e0")
-		(property "Reference" "#PWR029"
-			(at 173.99 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 171.45 167.6399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b5054e19-d8c6-4971-902c-931bff4c16b4")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 233.68 72.39 270)
 		(mirror x)
 		(unit 1)
@@ -11899,7 +13041,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 90.17 175.26 0)
+		(at 87.63 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11910,7 +13052,7 @@
 		(fields_autoplaced yes)
 		(uuid "9f3b5f78-64f5-4b6d-a33d-347ffdb46c90")
 		(property "Reference" "SW8"
-			(at 90.17 165.1 0)
+			(at 87.63 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11920,7 +13062,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 90.17 167.64 0)
+			(at 87.63 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11930,7 +13072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 171.196 0)
+			(at 83.82 158.496 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11941,7 +13083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 168.656 0)
+			(at 87.63 155.956 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11952,7 +13094,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 90.17 175.26 0)
+			(at 87.63 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11987,8 +13129,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 162.56 167.64 90)
+		(lib_id "power:GND")
+		(at 73.66 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11997,9 +13139,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a4cebb5a-508a-4753-8db2-0d25b94415c7")
-		(property "Reference" "R16"
-			(at 162.56 161.29 90)
+		(uuid "aaf7ef15-8c29-4dbc-8b22-2bfc7f0f46a3")
+		(property "Reference" "#PWR01"
+			(at 80.01 172.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12008,18 +13151,19 @@
 				)
 			)
 		)
-		(property "Value" "4.7K"
-			(at 162.56 163.83 90)
+		(property "Value" "GND"
+			(at 77.47 172.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 169.418 90)
+			(at 73.66 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12030,7 +13174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 167.64 0)
+			(at 73.66 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12040,8 +13184,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 162.56 167.64 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12052,15 +13196,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c2e2202a-84e8-46b8-b899-bf5466dbcfd4")
-		)
-		(pin "2"
-			(uuid "4016e052-26d4-4d59-be95-d28cd2b9bdbb")
+			(uuid "2a4e3244-2cf8-447a-9477-45b9f16b82b4")
 		)
 		(instances
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
-					(reference "R16")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -12296,6 +13437,84 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af6fdbd9-6254-494a-a10d-80ccf58ec1eb")
+		(property "Reference" "#PWR031"
+			(at 74.93 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdeaa1ac-506a-4329-bba1-1f6f587f6430")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -12781,7 +14000,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 34.29 156.21 0)
+		(at 31.75 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12792,7 +14011,7 @@
 		(fields_autoplaced yes)
 		(uuid "c276a76b-13f4-4fa5-98a7-7b985aa51537")
 		(property "Reference" "SW3"
-			(at 34.29 146.05 0)
+			(at 31.75 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12802,7 +14021,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 34.29 148.59 0)
+			(at 31.75 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12812,7 +14031,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 152.146 0)
+			(at 27.94 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12823,7 +14042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 149.606 0)
+			(at 31.75 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +14053,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 34.29 156.21 0)
+			(at 31.75 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13027,6 +14246,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 24.13 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cac0a380-fcc2-4aa1-b5dd-c9602ed22f8c")
+		(property "Reference" "#PWR039"
+			(at 17.78 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5ef3e9c-1e32-4689-87af-846b98aa98f7")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 212.09 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -13099,6 +14397,84 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 58.42 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfb94713-49d1-464a-a97f-980e54c93c16")
+		(property "Reference" "#PWR041"
+			(at 52.07 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.61 114.046 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 58.42 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43aae5de-5f7b-44b1-b9a6-b8529b58f5bf")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -13473,7 +14849,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 34.29 138.43 0)
+		(at 31.75 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13484,7 +14860,7 @@
 		(fields_autoplaced yes)
 		(uuid "d88355e4-f884-4c89-b432-d350c57a1fb7")
 		(property "Reference" "SW1"
-			(at 34.29 128.27 0)
+			(at 31.75 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13494,7 +14870,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 34.29 130.81 0)
+			(at 31.75 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13504,7 +14880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 134.366 0)
+			(at 27.94 110.236 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13515,7 +14891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 131.826 0)
+			(at 31.75 107.696 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13526,7 +14902,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 34.29 138.43 0)
+			(at 31.75 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13562,7 +14938,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 60.96 138.43 0)
+		(at 66.04 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13573,7 +14949,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8d3b42a-3776-4d4b-b116-e9b0619d94e6")
 		(property "Reference" "SW5"
-			(at 60.96 128.27 0)
+			(at 66.04 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13583,7 +14959,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 60.96 130.81 0)
+			(at 66.04 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13593,7 +14969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 134.366 0)
+			(at 62.23 110.236 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13604,7 +14980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 131.826 0)
+			(at 66.04 107.696 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13615,7 +14991,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 60.96 138.43 0)
+			(at 66.04 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13730,7 +15106,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 90.17 156.21 0)
+		(at 101.6 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13741,7 +15117,7 @@
 		(fields_autoplaced yes)
 		(uuid "e4cc3040-d7ad-4e31-bc7f-dc1449dc6c91")
 		(property "Reference" "SW7"
-			(at 90.17 146.05 0)
+			(at 101.6 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13751,7 +15127,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 90.17 148.59 0)
+			(at 101.6 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13761,7 +15137,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 152.146 0)
+			(at 97.79 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13772,7 +15148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 149.606 0)
+			(at 101.6 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13783,7 +15159,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 90.17 156.21 0)
+			(at 101.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14014,6 +15390,323 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 93.98 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8288cce-136b-4ec8-8e1f-2ae7b9c5316b")
+		(property "Reference" "#PWR043"
+			(at 87.63 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 114.046 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef2d3aef-d5f6-4081-a925-6ac9aa289828")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 30.48 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e838af69-41b2-4484-ae19-1aab8c9ac425")
+		(property "Reference" "#PWR038"
+			(at 24.13 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 175.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8de63d92-5ade-4d95-9451-84fff030f96e")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef2df7df-ccd9-4061-b8f9-46f4c46a63f1")
+		(property "Reference" "#PWR044"
+			(at 87.63 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 136.398 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e47d82e1-aa0d-43f2-8ae4-cfc2a8178ca3")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 78.74 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f15b1a78-f1dc-4eae-8bef-94bdf3e0d887")
+		(property "Reference" "SW12"
+			(at 80.01 179.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 80.01 181.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 78.74 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cbf6263-2c6d-4fdc-9c10-370bfd000eb3")
+		)
+		(pin "2"
+			(uuid "afe4f618-de67-4c2a-a434-9ac02a53c76c")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "SW12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 255.27 48.26 90)
 		(unit 1)
@@ -14165,6 +15858,130 @@
 			(project "oscilloscope"
 				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Interface_Expansion:PCF8574T")
+		(at 40.64 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc47daee-4443-4318-81f6-f75abe5ee845")
+		(property "Reference" "U3"
+			(at 42.7833 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCF8574T"
+			(at 42.7833 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, SOIC-16"
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ce596d98-f8e4-4513-a87a-bfebc7b665d8")
+		)
+		(pin "5"
+			(uuid "c52835fc-0e68-46a9-abe1-f09a5e16b494")
+		)
+		(pin "4"
+			(uuid "9aca0c69-03a0-4305-bd2b-388f1dab21a3")
+		)
+		(pin "6"
+			(uuid "d2c0e34f-f96f-4a62-91ff-6d109e7dbf49")
+		)
+		(pin "1"
+			(uuid "29e77d90-ca26-4c0c-b1b5-f8a78d7d6877")
+		)
+		(pin "8"
+			(uuid "d1cf0155-8645-4baa-9c60-f4b56e6d271d")
+		)
+		(pin "9"
+			(uuid "3ed3654e-d172-4286-bd6d-1bae1bf96a15")
+		)
+		(pin "10"
+			(uuid "e68d4140-1b91-450f-98ea-c2d1c8da27ae")
+		)
+		(pin "11"
+			(uuid "feb18fcd-4ba4-454b-850d-1d1a721e7b85")
+		)
+		(pin "2"
+			(uuid "594c4fd0-47a1-499a-8901-a5b58be8d623")
+		)
+		(pin "12"
+			(uuid "63f643e3-c9fe-4451-80f8-9147bd856956")
+		)
+		(pin "13"
+			(uuid "0419873e-4ab5-4cb0-894e-462ec4270cae")
+		)
+		(pin "14"
+			(uuid "0e718dca-5dc3-4e36-99a7-73ce4945d2db")
+		)
+		(pin "15"
+			(uuid "bea35250-4b35-4179-8c97-046267446f1e")
+		)
+		(pin "16"
+			(uuid "aeee51c9-b49a-4b73-8897-6e1375e52ce8")
+		)
+		(pin "7"
+			(uuid "32f78f40-6274-41ad-b863-e22ce674fa78")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/333ba46f-db56-48d6-a5f4-f917ade2357d"
+					(reference "U3")
 					(unit 1)
 				)
 			)
